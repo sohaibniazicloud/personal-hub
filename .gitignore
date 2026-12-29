@@ -1,0 +1,23 @@
+# Local operating system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local-only credentials and tool state
+.env
+.env.*
+!.env.example
+.aws/
+.agents/
+.codex/
+*.log
+
+# Optional development tooling and QA output; none is needed to run the site
+node_modules/
+test-results/
+playwright-report/
+screenshots/
+__pycache__/
